@@ -1,0 +1,1 @@
+The Idle Inc. universe comprises of many flat floating worlds. Each word comprises of more than a thousand deeds, both claimed and unclaimed. Players may explore any world they wish and view other players' deeds. A player could own deeds on multiple worlds.
