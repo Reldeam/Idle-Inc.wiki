@@ -10,4 +10,5 @@
 ## Farms
 ## Mines
 ## Factories
+* Bitcoin
 ## Labs
