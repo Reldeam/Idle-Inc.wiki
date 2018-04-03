@@ -1,5 +1,4 @@
 # Overview
-# Types
 # Statistics
 ## Speed
 ## Capacity
@@ -7,3 +6,7 @@
 # Upgrading
 ## Upgrade Tree
 # Demolishing
+# Types
+## Farms
+## Mines
+## Factories
