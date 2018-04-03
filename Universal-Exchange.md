@@ -29,3 +29,5 @@ A player may cancel a sell offer at any time without inuring any fee.
 While a deed is for sale it can not be activated.
 
 # Buying Deeds
+
+A player may buy any deed that is for sale as long as they have less than three deeds and they have enough credit to make the purchase. Upon purchasing a deed the player can activate the deed and activate any facilities that were on the deed at the time of sale, even if the player has not researched the required technologies to build the facility themselves.
