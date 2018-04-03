@@ -9,6 +9,7 @@
 # Types
 ## Farms
 ## Mines
+* Coal
 ## Factories
 * [Bitcoin](https://github.com/Reldeam/Idle-Inc/wiki/Bitcoin-Factory)
 ## Labs
