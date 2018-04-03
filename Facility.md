@@ -6,6 +6,8 @@ Only facilities on the active deed can be active. You can toggle a facility betw
 
 # Statistics
 
+Each facility has three statistics that can be improved through upgrades.
+
 ## Speed
 
 The speed of a facility is proportional to how fast each batch is produced. The faster the speed of a facility, the faster each batch is produced.
