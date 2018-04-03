@@ -2,7 +2,9 @@
 
 A deed to a property entities the owner of the deed to build, upgrade, run, and demolish facilities on that property. Each player starts with one deed, courtesy of Idle Inc. Up to 19 facilities can be built on each property. 
 
-![Property Grid](https://i.imgur.com/fyiaU9y.png)
+<img src="https://i.imgur.com/fyiaU9y.png" width="33%">
+
+_Caption - The layout of each property showing the 19 plots that a facility can be built on._
 
 A player may own up to three deeds at any give time, and have no less than one deed at any time. Even if the player owns more than one deed, only one deed can be active at any time. Only facilities on the active deed can be active themselves and produce resources. A player may choose to change which deed is the active deed at any time by travelling to that deed, this takes some time depending on how far away the deed is from the previously active deed.
 
