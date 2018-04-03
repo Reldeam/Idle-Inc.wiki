@@ -1,4 +1,6 @@
 # Overview
-# Buying a Deed
-# Selling a Deed
 # Biomes
+# Buying a Deed
+## Requirements
+# Selling a Deed
+## Requirements
