@@ -1,0 +1,1 @@
+The Ibis Corporation (operating under the trading name "Ibis"), Is the largest company in the Idle Inc. universe due to their monopolo
