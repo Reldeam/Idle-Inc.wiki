@@ -1,2 +1,10 @@
 # Overview
 # Types
+## Plant
+## Mineral
+## Metal
+## Material
+## Tool
+## Machine
+## Electronic
+## Technology
