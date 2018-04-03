@@ -6,7 +6,7 @@ Only facilities on the active deed can be active. You can toggle a facility betw
 
 # Statistics
 
-Each facility has three statistics that can be improved through upgrades.
+Each facility has three statistics (speed, capacity, and quality) that can be improved through upgrades.
 
 ## Speed
 
@@ -21,8 +21,31 @@ The capacity of a facility is proportional to the size of the input and output b
 The quality of a facility is proportional to the amount and chance that extra resources will be produced in each output batch.
 
 # Upgrading
+
+Each facility can be upgraded to improve the statistics of the facility or in some cases completely change the type of facility when reaching keystones in the facility's upgrade tree.
+
 ## Upgrade Tree
+
+Each facility has a corresponding upgrade tree. The upgrade tree contains many upgrade nodes connected via branches indicating prerequisite nodes that are required to be upgraded in a certain order. There may be many paths that can be taken in a facilities upgrade tree which will ultimately shape how the facility functions. 
+
+### Upgrade Node
+
+Each node has prerequisites before it can be bought, and then a cost to actually purchase the upgrade. Most nodes require previous nodes in the tree to be purchased as a prerequisite, but may also require certain technologies to have been researched first.
+
+### Keystones
+
+Keystones are special upgrade nodes that appear at the end of some upgrade trees (as leaves of the tree). Keystones fundamentally change how the factory functions, normally by changing the facility into a completely different type of facility.
+
+Some special keystones allow for the merging of facilities into Super Facilities when multiple facilities of the correct type and upgrades are built next to each other.
+
 # Demolishing
+
+# Proximity Bonus
+
+When more than one of the same type of facility are built next to each other they acquire a proximity bonus. The bonus increases all statistics of the facilities, proportional to the number of neighbours the facility's neighbour with the least neighbours has (called the _weakest link_). Therefore the maximum weakest link is six for a facility that is built in the middle of a deed with all plots on the deed having the same facility.
+
+All possible weakest link values are: 0 - 6.
+
 # Types
 ## Farms
 ## Mines
