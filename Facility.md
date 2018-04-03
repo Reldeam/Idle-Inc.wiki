@@ -10,3 +10,4 @@
 ## Farms
 ## Mines
 ## Factories
+## Labs
