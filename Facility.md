@@ -40,6 +40,8 @@ Some special keystones allow for the merging of facilities into Super Facilities
 
 # Demolishing
 
+A facility can be demolished at any time. There is no refund for demolishing a facility. If the facility was in the process of producing resources, the entire input batch is lost and none of the output batch is recovered.
+
 # Proximity Bonus
 
 When more than one of the same type of facility are built next to each other they acquire a proximity bonus. The bonus increases all statistics of the facilities, proportional to the number of neighbours the facility's neighbour with the least neighbours has (called the _weakest link_). Therefore the maximum weakest link is six for a facility that is built in the middle of a deed with all plots on the deed having the same facility.
