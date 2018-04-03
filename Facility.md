@@ -2,7 +2,7 @@
 
 Facilities produce resources. They can be built on an empty lot on any deed owned by the player. When a facility is active it produces resources in batches. Each facility produces different resources. Some facilities also require an input batch of resources to produce an output batch.
 
-Only facilities on the active deed can be active. You can toggle a facility between active and inactive at any time. If a facility is in the process of producing a batch of resources the production is halted. When the facility is reactivated the production begins at the same point that it was halted at.
+Only facilities on the active deed can be active. You can toggle a facility between active and inactive at any time. If a facility is in the process of producing a batch of resources when the factory is set to inactive, the production is halted. When the facility is reactivated the production begins at the same point that it was halted at.
 
 # Statistics
 
