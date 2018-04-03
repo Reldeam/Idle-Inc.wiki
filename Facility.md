@@ -10,5 +10,5 @@
 ## Farms
 ## Mines
 ## Factories
-* Bitcoin
+* [Bitcoin](https://github.com/Reldeam/Idle-Inc/wiki/Bitcoin-Factory)
 ## Labs
