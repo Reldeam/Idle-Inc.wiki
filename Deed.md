@@ -41,4 +41,10 @@ Scattered throughout the universe on many planes are deeds that have not been cl
 
 # Selling a Deed
 
-If a player owns more than one deed they can sell any of their nonactive deeds on the Universal Exchange. A deed that is currently being sold on the Universal Exchange cannot be activated. 
+If a player owns more than one deed they can sell any of their nonactive deeds on the Universal Exchange. A deed that is currently being sold on the Universal Exchange cannot be activated.
+
+# Environment
+
+A new deed begins as a pristine environment that reflects an idealistic version of its biome. The environment will change to reflect the find of facilities being built on the deed. For example, if the deed consists of mostly mines, the environment will reflect this by becoming more like a quarry than an untouched piece of nature. If there are many dirty factories then the toxic waste will be evident in the environment. These changes are purely aesthetic.
+
+![Illustration of environmental damage](https://i.pinimg.com/originals/f2/c7/00/f2c700de86d5d9a594a2b6b82da65f04.jpg)   
