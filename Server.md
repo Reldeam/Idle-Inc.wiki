@@ -1,5 +1,7 @@
 # Overview
 
+![Flochart of Server Architecture](https://i.imgur.com/tM8iKU4.png)
+
 # Master Server
 
 The Master Server handles the tick-tock cycle and plane allocations to plane servers. The Master server sends out a tick to all Plane Servers and waits to receive a tock response from all Plane servers before sending another tick. The minimum time between each tick is one second. This is also the optimal time and the Master Server will bring more Plane servers online to try and maintain this number.
