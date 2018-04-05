@@ -55,3 +55,5 @@ All possible weakest link values are: 0 - 6.
 ## Factories
 * [Bitcoin](https://github.com/Reldeam/Idle-Inc/wiki/Bitcoin-Factory)
 ## Labs
+
+Labs produce resources specifically for purchasing technology nodes. Labs therefore usually have a very low chance of successfully producing the output batch. Most of the time the output batch fails and nothing is produced even though the input batch was consumed.
