@@ -17,7 +17,6 @@ Each node has both prerequisites before the node can be purchased, as well as a 
 ### Machinery
 ### Material
 ### Mining
-### Science
 ### Tools
 
 
